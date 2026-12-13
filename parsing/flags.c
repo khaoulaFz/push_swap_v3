@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   flags.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hel-idry <hel-idry@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: khaoulalinux <khaoulalinux@student.42.f    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 23:09:21 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/13 14:07:11 by hel-idry         ###   ########.fr       */
+/*   Updated: 2026/12/13 23:20:01 by khaoulalinu      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,7 +77,7 @@ int	is_there_args(int *pos, int argc)
 {
 	if (pos[0] || pos[1])
 	{
-		if(pos[0] && pos[1] && argc < 4)
+		if (pos[0] && pos[1] && argc < 4)
 			return (0);
 		else if (argc < 3)
 			return (0);

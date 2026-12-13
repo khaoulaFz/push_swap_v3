@@ -3,24 +3,24 @@
 /*                                                        :::      ::::::::   */
 /*   adaptive.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: khafaouz <khafaouz@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: khaoulalinux <khaoulalinux@student.42.f    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 19:51:07 by khafaouz          #+#    #+#             */
-/*   Updated: 2026/12/13 19:59:57 by khafaouz         ###   ########.fr       */
+/*   Updated: 2026/12/13 23:27:24 by khaoulalinu      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-void    mode_adaptive(t_stack *stack)
+void	mode_adaptive(t_stack *stack)
 {
-    float   disorder;
-    
-    disorder = calculate_disorder(stack);
-    if(disorder < 0.2)
-        simple_sort(stack);
-    else if(disorder < 0.5)
-        medium_sort(stack);
-    else
-        complex_sort(stack);
+	float	disorder;
+
+	disorder = calculate_disorder(stack);
+	if (disorder < 0.2)
+		simple_sort(stack);
+	else if (disorder < 0.5)
+		medium_sort(stack);
+	else
+		complex_sort(stack);
 }

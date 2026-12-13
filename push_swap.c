@@ -6,7 +6,7 @@
 /*   By: khaoulalinux <khaoulalinux@student.42.f    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 23:39:39 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/13 21:53:00 by khaoulalinu      ###   ########.fr       */
+/*   Updated: 2026/12/13 23:06:31 by khaoulalinu      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@ static int	init_stack(t_stack *stack)
 	stack->stack_a = NULL;
 	stack->stack_b = NULL;
 	stack->count = 0;
+	stack->disorder = 0;
 	stack->algo = NO_FLAG;
 	stack->flags = malloc(6 * sizeof(int));
 	stack->pos = malloc (2 * sizeof(int));
@@ -56,6 +57,7 @@ static int	load_stack(t_stack *stack, int argc, char **argv)
 		return (0);
 	stack->algo = which_alog(stack->flags, stack->pos);
 	stack->stack_a = create_list(num, stack->count);
+	stack->disorder = calculate_disorder(stack);
 	free(num);
 	ft_sorting(stack);
 	show_list(stack->stack_a);

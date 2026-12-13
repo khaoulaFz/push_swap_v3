@@ -6,7 +6,7 @@
 /*   By: khaoulalinux <khaoulalinux@student.42.f    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 00:13:16 by hel-idry          #+#    #+#             */
-/*   Updated: 2026/12/13 21:19:33 by khaoulalinu      ###   ########.fr       */
+/*   Updated: 2026/12/13 22:42:08 by khaoulalinu      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,8 +30,7 @@ void	show_strategy(t_stack *stack)
 {
 	float	disorder;
 
-	disorder = calculate_disorder(stack);
-	printf("disorder : %f\n", disorder);
+	disorder = stack->disorder;
 	printf("[bench] strategy:  ");
 	if (stack->algo == NO_FLAG || stack->algo == ADAPTIVE)
 	{
@@ -68,7 +67,7 @@ void	show_bench(t_stack *stack)
 	float	disorder;
 	int		total_ops;
 
-	disorder = calculate_disorder(stack);
+	disorder = stack->disorder;
 	show_disorder(disorder);
 	show_strategy(stack);
 	total_ops = count_total_ops(stack->ops);

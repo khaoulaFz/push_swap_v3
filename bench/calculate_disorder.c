@@ -6,7 +6,7 @@
 /*   By: khaoulalinux <khaoulalinux@student.42.f    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 20:02:09 by khafaouz          #+#    #+#             */
-/*   Updated: 2026/12/13 21:34:56 by khaoulalinu      ###   ########.fr       */
+/*   Updated: 2026/12/13 23:19:08 by khaoulalinu      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,6 @@ float	calculate_disorder(t_stack *stack)
 	mistake = 0;
 	total_pairs = 0;
 	head = stack->stack_a;
-    printf("head :%d\n", head->data);
 	while (head != NULL)
 	{
 		current = head->next;

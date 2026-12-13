@@ -3,13 +3,12 @@
 /*                                                        :::      ::::::::   */
 /*   init_list.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: khafaouz <khafaouz@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: khaoulalinux <khaoulalinux@student.42.f    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 19:18:14 by khafaouz          #+#    #+#             */
-/*   Updated: 2026/12/13 19:18:15 by khafaouz         ###   ########.fr       */
+/*   Updated: 2026/12/13 23:19:46 by khaoulalinu      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 
 #include "../push_swap.h"
 
